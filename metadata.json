@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Screen Recorder",
+  "description": "A web-based screen recorder with ultra-low bandwidth options and AI-powered video analysis using Gemini.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ]
+}
